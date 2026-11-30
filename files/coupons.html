@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Coupons | CouponHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="browse">
+  <nav class="navbar" id="nav"></nav>
+  <main class="container">
+    <div class="page-header">
+      <h1>Find the best coupons</h1>
+      <p id="welcome">Discover and save your favourite deals.</p>
+    </div>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search by title, code or description" aria-label="Search">
+      <select id="category" aria-label="Category"></select>
+      <select id="sort" aria-label="Sort">
+        <option value="expiry">Expiring soonest</option>
+        <option value="discount">Biggest discount</option>
+        <option value="rating">Top rated</option>
+        <option value="title">A to Z</option>
+      </select>
+      <label class="check"><input type="checkbox" id="hideExpired" checked> Hide expired</label>
+    </div>
+    <p class="meta" id="count"></p>
+    <div class="coupon-grid" id="grid"></div>
+  </main>
+  <dialog id="modal"><div class="modal-box" id="modalBody"></div></dialog>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

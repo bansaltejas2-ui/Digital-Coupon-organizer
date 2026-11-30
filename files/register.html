@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | CouponHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="register">
+  <div class="auth-container">
+    <div class="auth-card">
+      <h1>🎟️ CouponHub</h1>
+      <h2>Create your account</h2><br>
+      <form id="registerForm" novalidate>
+        <input type="text" id="name" placeholder="Your name" autocomplete="name">
+        <input type="email" id="email" placeholder="Email address" autocomplete="email">
+        <input type="password" id="password" placeholder="Password (min 6 characters)" autocomplete="new-password">
+        <input type="password" id="confirm" placeholder="Confirm password" autocomplete="new-password">
+        <div class="error" id="formError"></div>
+        <button type="submit">Create Account</button>
+      </form><br>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

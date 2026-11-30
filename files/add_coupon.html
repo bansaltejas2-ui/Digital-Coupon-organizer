@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add Coupon | CouponHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="add">
+  <nav class="navbar" id="nav"></nav>
+  <main class="container">
+    <div class="page-header">
+      <h1>Add a coupon</h1>
+      <p>Share a deal you found. It appears on the Browse page for everyone. All amounts are in rupees (₹).</p>
+    </div>
+    <div class="panel">
+      <h2 id="formTitle">Add coupon</h2>
+      <form id="couponForm" class="form" novalidate>
+        <div class="row">
+          <div><label class="f" for="cTitle">Title</label><input id="cTitle" maxlength="60" placeholder="e.g. 20% off on groceries"></div>
+          <div><label class="f" for="cCategory">Category</label><input id="cCategory" list="cats" maxlength="25" placeholder="Food, Fashion, Travel..."><datalist id="cats"></datalist></div>
+        </div>
+        <div class="row">
+          <div><label class="f" for="cDiscount">Discount (%)</label><input id="cDiscount" type="number" min="1" max="100"></div>
+          <div><label class="f" for="cMin">Minimum order (₹)</label><input id="cMin" type="number" min="0" step="1" value="0"></div>
+        </div>
+        <div class="row">
+          <div><label class="f" for="cCode">Coupon code</label><input id="cCode" maxlength="20" placeholder="e.g. SAVE20"></div>
+          <div><label class="f" for="cExpiry">Expiry date</label><input id="cExpiry" type="date"></div>
+        </div>
+        <label class="f" for="cDesc">Description</label>
+        <textarea id="cDesc" rows="2" maxlength="160" placeholder="Where and how can this coupon be used?"></textarea>
+        <div class="error" id="formError"></div>
+        <div class="row">
+          <button class="btn" type="submit" id="saveBtn">Add coupon</button>
+        </div>
+      </form>
+    </div>
+    <div class="panel">
+      <h2>Coupons I added</h2>
+      <div class="table-wrap" id="myAdded"></div>
+    </div>
+  </main>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
